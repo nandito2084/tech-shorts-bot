@@ -1,11 +1,4 @@
 {
-  "7a301e07d00ac075": {
-    "title": "Rumored Steam Deck 2 APU Appears in Leaked Benchmarks with 50% More CPU Cores",
-    "title_norm": "rumored steam deck 2 apu appears in leaked benchmarks with 50  more cpu cores",
-    "link": "https://www.techpowerup.com/353888/rumored-steam-deck-2-apu-appears-in-leaked-benchmarks-with-50-more-cpu-cores",
-    "source": "TechPowerUp",
-    "seen_at": "2026-10-21T13:01:12.260711+00:00"
-  },
   "6e335d5a5ea6e104": {
     "title": "New MSI Afterburner Plugin Brings 28 Thermal Grizzly WireView Pro II Sensors To Your In-Game Overlay, Including Individual 12V-2×6 Pin Monitoring.",
     "title_norm": "new msi afterburner plugin brings 28 thermal grizzly wireview pro ii sensors to your in game overlay  including individual 12v 2 6 pin monitoring",
@@ -89,5 +82,12 @@
     "link": "https://www.techpowerup.com/354944/intel-publishes-benchmarks-for-d270-crescent-island-gpu-claims-wins-over-rtx-pro-6000",
     "source": "TechPowerUp",
     "seen_at": "2026-11-17T17:11:57.717032+00:00"
+  },
+  "9bad63bf1a912b69": {
+    "title": "Latest NVIDIA Drivers Might Cause Excessive SSD Writing",
+    "title_norm": "latest nvidia drivers might cause excessive ssd writing",
+    "link": "https://www.techpowerup.com/354996/latest-nvidia-drivers-might-cause-excessive-ssd-writing",
+    "source": "TechPowerUp",
+    "seen_at": "2026-11-20T16:19:18.828057+00:00"
   }
 }
