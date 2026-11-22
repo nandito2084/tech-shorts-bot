@@ -1,18 +1,4 @@
 {
-  "6e335d5a5ea6e104": {
-    "title": "New MSI Afterburner Plugin Brings 28 Thermal Grizzly WireView Pro II Sensors To Your In-Game Overlay, Including Individual 12V-2×6 Pin Monitoring.",
-    "title_norm": "new msi afterburner plugin brings 28 thermal grizzly wireview pro ii sensors to your in game overlay  including individual 12v 2 6 pin monitoring",
-    "link": "https://wccftech.com/new-msi-afterburner-plugin-brings-28-thermal-grizzly-wireview-pro-ii-sensors-to-your-in-game-overlay-including-individual-12v-2x6-pin-monitoring/",
-    "source": "Wccftech",
-    "seen_at": "2026-10-22T13:02:23.801769+00:00"
-  },
-  "e831c631edd8d702": {
-    "title": "NVIDIA GeForce RTX 5080 & RTX 5070 Ti 16 GB Graphics Cards Witness A Huge Price Increase of Up to $300, As Market Prepares For An Even More Expensive 24 GB 5080",
-    "title_norm": "nvidia geforce rtx 5080   rtx 5070 ti 16 gb graphics cards witness a huge price increase of up to  300  as market prepares for an even more expensive 24 gb 5080",
-    "link": "https://wccftech.com/nvidia-geforce-rtx-5080-rtx-5070-ti-16-gb-huge-price-increase-24-gb-5080-inbound/",
-    "source": "Wccftech",
-    "seen_at": "2026-10-23T12:41:23.184616+00:00"
-  },
   "819c0990015bebb7": {
     "title": "AMD Zen 6 Shows Up To 24% Higher Per-Clock Performance Than Zen 5, Promising A Big Leap For Ryzen Upgraders",
     "title_norm": "amd zen 6 shows up to 24  higher per clock performance than zen 5  promising a big leap for ryzen upgraders",
@@ -89,5 +75,12 @@
     "link": "https://www.techpowerup.com/354996/latest-nvidia-drivers-might-cause-excessive-ssd-writing",
     "source": "TechPowerUp",
     "seen_at": "2026-11-20T16:19:18.828057+00:00"
+  },
+  "e9ec820621feec91": {
+    "title": "NVIDIA’s 621.35 Hotfix Driver Still Writes Excessively To The SSD; One User Claims 36GB Was Already Recorded When His PC Was Running Idle Overnight",
+    "title_norm": "nvidia s 621 35 hotfix driver still writes excessively to the ssd  one user claims 36gb was already recorded when his pc was running idle overnight",
+    "link": "https://wccftech.com/nvidia-geforce-hotfix-driver-621-35-reportedly-fails-to-fully-fix-excessive-ssd-writes/",
+    "source": "Wccftech",
+    "seen_at": "2026-11-22T15:20:51.968374+00:00"
   }
 }
