@@ -1,11 +1,4 @@
 {
-  "819c0990015bebb7": {
-    "title": "AMD Zen 6 Shows Up To 24% Higher Per-Clock Performance Than Zen 5, Promising A Big Leap For Ryzen Upgraders",
-    "title_norm": "amd zen 6 shows up to 24  higher per clock performance than zen 5  promising a big leap for ryzen upgraders",
-    "link": "https://wccftech.com/amd-zen-6-higher-per-clock-performance-than-zen-5-promising-big-leap-for-ryzen-upgraders/",
-    "source": "Wccftech",
-    "seen_at": "2026-10-24T12:03:52.030467+00:00"
-  },
   "f3504350b8aea2b1": {
     "title": "La GeForce RTX 5080 24 GB implicará que la RTX 5070 Ti sea la GPU más potente que pueda comprar un gamer",
     "title_norm": "la geforce rtx 5080 24 gb implicara que la rtx 5070 ti sea la gpu mas potente que pueda comprar un gamer",
@@ -82,5 +75,12 @@
     "link": "https://wccftech.com/nvidia-geforce-hotfix-driver-621-35-reportedly-fails-to-fully-fix-excessive-ssd-writes/",
     "source": "Wccftech",
     "seen_at": "2026-11-22T15:20:51.968374+00:00"
+  },
+  "53ccdcc77dbb3891": {
+    "title": "An Air Monitor Helped User Discover RTX 5090 Melting Inside His PC After Detecting Hazardous Airborne Particles",
+    "title_norm": "an air monitor helped user discover rtx 5090 melting inside his pc after detecting hazardous airborne particles",
+    "link": "https://wccftech.com/an-air-monitor-helped-user-discover-rtx-5090-melting/",
+    "source": "Wccftech",
+    "seen_at": "2026-11-29T16:18:03.471091+00:00"
   }
 }
