@@ -1,11 +1,4 @@
 {
-  "f3504350b8aea2b1": {
-    "title": "La GeForce RTX 5080 24 GB implicará que la RTX 5070 Ti sea la GPU más potente que pueda comprar un gamer",
-    "title_norm": "la geforce rtx 5080 24 gb implicara que la rtx 5070 ti sea la gpu mas potente que pueda comprar un gamer",
-    "link": "https://elchapuzasinformatico.com/2026/10/nvidia-geforce-rtx-5080-24-gb-lanzamiento-diciembre/",
-    "source": "El Chapuzas Informático",
-    "seen_at": "2026-10-31T13:44:56.023175+00:00"
-  },
   "4ddc5a0eb7f796c1": {
     "title": "Vendors Are Now Recommending Distributors To Focus On Older RTX 30 Series And AMD GPUs As RTX 50 Series Faces Shortages",
     "title_norm": "vendors are now recommending distributors to focus on older rtx 30 series and amd gpus as rtx 50 series faces shortages",
@@ -82,5 +75,12 @@
     "link": "https://wccftech.com/an-air-monitor-helped-user-discover-rtx-5090-melting/",
     "source": "Wccftech",
     "seen_at": "2026-11-29T16:18:03.471091+00:00"
+  },
+  "e257fa2e0125bfd5": {
+    "title": "Intel's 12 P-Core \"Razor Lake\" Chip Reportedly Gets 120 MB of bLLC",
+    "title_norm": "intel s 12 p core  razor lake  chip reportedly gets 120 mb of bllc",
+    "link": "https://www.techpowerup.com/355290/intels-12-p-core-razor-lake-chip-reportedly-gets-120-mb-of-bllc",
+    "source": "TechPowerUp",
+    "seen_at": "2026-11-30T20:24:05.439575+00:00"
   }
 }
