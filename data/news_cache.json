@@ -1,11 +1,4 @@
 {
-  "4ddc5a0eb7f796c1": {
-    "title": "Vendors Are Now Recommending Distributors To Focus On Older RTX 30 Series And AMD GPUs As RTX 50 Series Faces Shortages",
-    "title_norm": "vendors are now recommending distributors to focus on older rtx 30 series and amd gpus as rtx 50 series faces shortages",
-    "link": "https://wccftech.com/vendors-are-now-recommending-distributors-to-focus-on-older-rtx-30-series-and-amd-gpus/",
-    "source": "Wccftech",
-    "seen_at": "2026-11-02T17:08:19.440172+00:00"
-  },
   "59d9690261e8de66": {
     "title": "NVIDIA RTX 5070 Ti Climbs $160 in Eight Days, Now 79% Over MSRP",
     "title_norm": "nvidia rtx 5070 ti climbs  160 in eight days  now 79  over msrp",
@@ -82,5 +75,12 @@
     "link": "https://www.techpowerup.com/355290/intels-12-p-core-razor-lake-chip-reportedly-gets-120-mb-of-bllc",
     "source": "TechPowerUp",
     "seen_at": "2026-11-30T20:24:05.439575+00:00"
+  },
+  "7712559616478e61": {
+    "title": "NVIDIA GeForce RTX 20 & 30 GPUs Get A New Lease On Life With INT8 DLSS Mod, Delivering Up To 15% More FPS & Smoother Ray Tracing",
+    "title_norm": "nvidia geforce rtx 20   30 gpus get a new lease on life with int8 dlss mod  delivering up to 15  more fps   smoother ray tracing",
+    "link": "https://wccftech.com/nvidia-geforce-rtx-20-30-gpus-get-a-new-lease-on-life-with-int8-dlss-mod-delivering-up-to-15-more-fps-smoother-ray-tracing/",
+    "source": "Wccftech",
+    "seen_at": "2026-12-04T16:00:05.052198+00:00"
   }
 }
