@@ -1,11 +1,4 @@
 {
-  "59d9690261e8de66": {
-    "title": "NVIDIA RTX 5070 Ti Climbs $160 in Eight Days, Now 79% Over MSRP",
-    "title_norm": "nvidia rtx 5070 ti climbs  160 in eight days  now 79  over msrp",
-    "link": "https://www.techpowerup.com/354549/nvidia-rtx-5070-ti-climbs-usd-160-in-eight-days-now-79-over-msrp",
-    "source": "TechPowerUp",
-    "seen_at": "2026-11-07T14:04:11.135977+00:00"
-  },
   "919a1f8f6001cb37": {
     "title": "AMD Ryzen 7 9800X3D Drops To $399 At Newegg, While Many AM5 8-Core X3D Processors Got A Cut By Up $65",
     "title_norm": "amd ryzen 7 9800x3d drops to  399 at newegg  while many am5 8 core x3d processors got a cut by up  65",
@@ -96,5 +89,12 @@
     "link": "https://elchapuzasinformatico.com/2026/12/dlss-unlocked-rtx-20-rtx-30-int8/",
     "source": "El Chapuzas Informático",
     "seen_at": "2026-12-06T16:25:58.334484+00:00"
+  },
+  "1bda18d3b187c0ad": {
+    "title": "A $30 GTX 970 Gets Modded With 8GB VRAM, Up From 3.5GB, Using Nothing But A Household Clothes Iron; No Custom VBIOS Was Flashed Either",
+    "title_norm": "a  30 gtx 970 gets modded with 8gb vram  up from 3 5gb  using nothing but a household clothes iron  no custom vbios was flashed either",
+    "link": "https://wccftech.com/modder-upgrades-nvidia-gtx-970-to-8gb-vram-using-clothes-iron/",
+    "source": "Wccftech",
+    "seen_at": "2026-12-07T20:51:25.556218+00:00"
   }
 }
