@@ -1,18 +1,4 @@
 {
-  "bdf0f12f5d0a277d": {
-    "title": "MSI Reportedly Plans RTX 5080 Price Hikes of up to $1,200 in China",
-    "title_norm": "msi reportedly plans rtx 5080 price hikes of up to  1 200 in china",
-    "link": "https://www.techpowerup.com/354703/msi-reportedly-plans-rtx-5080-price-hikes-of-up-to-usd-1-200-in-china",
-    "source": "TechPowerUp",
-    "seen_at": "2026-11-13T15:31:24.415028+00:00"
-  },
-  "a9bdd83c5091e682": {
-    "title": "Red Dead Redemption 2’s Modded Ray Tracing Cuts RTX 5080 Performance From 110 FPS to 50 FPS at 4K With NVIDIA DLSS",
-    "title_norm": "red dead redemption 2 s modded ray tracing cuts rtx 5080 performance from 110 fps to 50 fps at 4k with nvidia dlss",
-    "link": "https://wccftech.com/red-dead-redemption-2-ray-tracing-cuts-rtx-5080-performance-4k/",
-    "source": "Wccftech",
-    "seen_at": "2026-11-13T15:34:32.637794+00:00"
-  },
   "7e044e56c2683248": {
     "title": "GeForce RTX 5090 And RTX 5080 Witness A Sudden Price Drop Of Up To 22% In Japan, But It’s Unlikely Due To Jensen’s Resignation",
     "title_norm": "geforce rtx 5090 and rtx 5080 witness a sudden price drop of up to 22  in japan  but it s unlikely due to jensen s resignation",
@@ -110,5 +96,12 @@
     "link": "https://wccftech.com/core-ultra-9-4970k-bfc-leaks-geekbench-58-percent-faster-multi-core/",
     "source": "Wccftech",
     "seen_at": "2026-12-12T23:10:41.028569+00:00"
+  },
+  "394ca8986323f4ef": {
+    "title": "Un modder logra duplicar la memoria VRAM de su GeForce GTX 970 de 30 dólares usando una plancha para la ropa",
+    "title_norm": "un modder logra duplicar la memoria vram de su geforce gtx 970 de 30 dolares usando una plancha para la ropa",
+    "link": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa",
+    "source": "Xataka",
+    "seen_at": "2026-12-13T22:53:41.285151+00:00"
   }
 }
