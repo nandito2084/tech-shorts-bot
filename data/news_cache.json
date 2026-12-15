@@ -1,11 +1,4 @@
 {
-  "7e044e56c2683248": {
-    "title": "GeForce RTX 5090 And RTX 5080 Witness A Sudden Price Drop Of Up To 22% In Japan, But It’s Unlikely Due To Jensen’s Resignation",
-    "title_norm": "geforce rtx 5090 and rtx 5080 witness a sudden price drop of up to 22  in japan  but it s unlikely due to jensen s resignation",
-    "link": "https://wccftech.com/geforce-rtx-5090-and-rtx-5080-witness-a-sudden-price-drop-of-up-to-22-in-japan-but-its-unlikely-due-to-jensens-resignation/",
-    "source": "Wccftech",
-    "seen_at": "2026-11-14T14:12:56.800805+00:00"
-  },
   "fe005f57c0241d0f": {
     "title": "Astro Bot Runs Natively on PC Through AnyPS5, With DLSS Frame Generation",
     "title_norm": "astro bot runs natively on pc through anyps5  with dlss frame generation",
@@ -103,5 +96,12 @@
     "link": "https://www.xataka.com/componentes/modder-logra-duplicar-memoria-vram-su-geforce-gtx-970-30-dolares-usando-plancha-para-ropa",
     "source": "Xataka",
     "seen_at": "2026-12-13T22:53:41.285151+00:00"
+  },
+  "7b1a80444b08d620": {
+    "title": "El Intel Core Ultra 9 4970K BFC se filtra en Geekbench 7 y decepciona superando por muy poco al Ryzen 9 9950X3D2 en Single Core y perdiendo en Multi",
+    "title_norm": "el intel core ultra 9 4970k bfc se filtra en geekbench 7 y decepciona superando por muy poco al ryzen 9 9950x3d2 en single core y perdiendo en multi",
+    "link": "https://elchapuzasinformatico.com/2026/12/core-ultra-9-4970k-bfc-geekbench-7-rendimiento/",
+    "source": "El Chapuzas Informático",
+    "seen_at": "2026-12-15T03:39:12.667645+00:00"
   }
 }
