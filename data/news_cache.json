@@ -1,11 +1,4 @@
 {
-  "e0f0817c5f816d71": {
-    "title": "Intel Publishes Benchmarks for D270 \"Crescent Island\" GPU, Claims Wins Over RTX PRO 6000",
-    "title_norm": "intel publishes benchmarks for d270  crescent island  gpu  claims wins over rtx pro 6000",
-    "link": "https://www.techpowerup.com/354944/intel-publishes-benchmarks-for-d270-crescent-island-gpu-claims-wins-over-rtx-pro-6000",
-    "source": "TechPowerUp",
-    "seen_at": "2026-11-17T17:11:57.717032+00:00"
-  },
   "9bad63bf1a912b69": {
     "title": "Latest NVIDIA Drivers Might Cause Excessive SSD Writing",
     "title_norm": "latest nvidia drivers might cause excessive ssd writing",
@@ -110,5 +103,12 @@
     "link": "https://www.techpowerup.com/355890/intel-core-ultra-7-4850k-and-ultra-5-4650kf-nova-lake-s-cpus-show-up-in-geekbench-7",
     "source": "TechPowerUp",
     "seen_at": "2026-12-17T14:31:08.163030+00:00"
+  },
+  "e2babe7dba4e0d84": {
+    "title": "La burbuja de la IA se desinfla y comienza el fin de la escasez de GPU gaming: NVIDIA aumenta el suministro de las RTX 50 y sus precios caerían en 2027",
+    "title_norm": "la burbuja de la ia se desinfla y comienza el fin de la escasez de gpu gaming  nvidia aumenta el suministro de las rtx 50 y sus precios caerian en 2027",
+    "link": "https://elchapuzasinformatico.com/2026/12/nvidia-aumenta-suministro-rtx-50-caida-precios-2027/",
+    "source": "El Chapuzas Informático",
+    "seen_at": "2026-12-18T13:59:07.234048+00:00"
   }
 }
