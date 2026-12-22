@@ -1,11 +1,4 @@
 {
-  "9bad63bf1a912b69": {
-    "title": "Latest NVIDIA Drivers Might Cause Excessive SSD Writing",
-    "title_norm": "latest nvidia drivers might cause excessive ssd writing",
-    "link": "https://www.techpowerup.com/354996/latest-nvidia-drivers-might-cause-excessive-ssd-writing",
-    "source": "TechPowerUp",
-    "seen_at": "2026-11-20T16:19:18.828057+00:00"
-  },
   "e9ec820621feec91": {
     "title": "NVIDIA’s 621.35 Hotfix Driver Still Writes Excessively To The SSD; One User Claims 36GB Was Already Recorded When His PC Was Running Idle Overnight",
     "title_norm": "nvidia s 621 35 hotfix driver still writes excessively to the ssd  one user claims 36gb was already recorded when his pc was running idle overnight",
@@ -117,5 +110,12 @@
     "link": "https://wccftech.com/nvidia-geforce-rtx-3070-ti-returns-at-544-in-china-cheaper-than-rtx-5060-ti-but-pricier-than-rtx-5060/",
     "source": "Wccftech",
     "seen_at": "2026-12-19T13:26:19.540924+00:00"
+  },
+  "82b619a61a9f65a6": {
+    "title": "Samsung Exynos 2700, el golpe sobre la mesa frente a Qualcomm: llegará a los Galaxy S27 con 2 nm, un 19% más de rendimiento en CPU, un 33% en GPU y hasta un 50% más de eficiencia energética en IA",
+    "title_norm": "samsung exynos 2700  el golpe sobre la mesa frente a qualcomm  llegara a los galaxy s27 con 2 nm  un 19  mas de rendimiento en cpu  un 33  en gpu y hasta un 50  mas de eficiencia energetica en ia",
+    "link": "https://elchapuzasinformatico.com/2026/12/samsung-exynos-2700/",
+    "source": "El Chapuzas Informático",
+    "seen_at": "2026-12-22T15:07:12.971998+00:00"
   }
 }
