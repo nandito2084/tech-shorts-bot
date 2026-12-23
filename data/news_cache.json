@@ -1,11 +1,4 @@
 {
-  "e9ec820621feec91": {
-    "title": "NVIDIA’s 621.35 Hotfix Driver Still Writes Excessively To The SSD; One User Claims 36GB Was Already Recorded When His PC Was Running Idle Overnight",
-    "title_norm": "nvidia s 621 35 hotfix driver still writes excessively to the ssd  one user claims 36gb was already recorded when his pc was running idle overnight",
-    "link": "https://wccftech.com/nvidia-geforce-hotfix-driver-621-35-reportedly-fails-to-fully-fix-excessive-ssd-writes/",
-    "source": "Wccftech",
-    "seen_at": "2026-11-22T15:20:51.968374+00:00"
-  },
   "53ccdcc77dbb3891": {
     "title": "An Air Monitor Helped User Discover RTX 5090 Melting Inside His PC After Detecting Hazardous Airborne Particles",
     "title_norm": "an air monitor helped user discover rtx 5090 melting inside his pc after detecting hazardous airborne particles",
@@ -117,5 +110,12 @@
     "link": "https://elchapuzasinformatico.com/2026/12/samsung-exynos-2700/",
     "source": "El Chapuzas Informático",
     "seen_at": "2026-12-22T15:07:12.971998+00:00"
+  },
+  "e3384b2c643f44fc": {
+    "title": "Intel Core Ultra 9 4950K Scores 3,695 Points in Geekbench 6.7 Single-Core, Nearly 22% Above Core Ultra 9 285K and 17 % Above Ryzen 9 9950X",
+    "title_norm": "intel core ultra 9 4950k scores 3 695 points in geekbench 6 7 single core  nearly 22  above core ultra 9 285k and 17   above ryzen 9 9950x",
+    "link": "https://wccftech.com/intel-core-ultra-9-4950k-leak-strong-single-core-performance-vs-285k-9950x3d/",
+    "source": "Wccftech",
+    "seen_at": "2026-12-23T15:00:04.216044+00:00"
   }
 }
