@@ -1,11 +1,4 @@
 {
-  "53ccdcc77dbb3891": {
-    "title": "An Air Monitor Helped User Discover RTX 5090 Melting Inside His PC After Detecting Hazardous Airborne Particles",
-    "title_norm": "an air monitor helped user discover rtx 5090 melting inside his pc after detecting hazardous airborne particles",
-    "link": "https://wccftech.com/an-air-monitor-helped-user-discover-rtx-5090-melting/",
-    "source": "Wccftech",
-    "seen_at": "2026-11-29T16:18:03.471091+00:00"
-  },
   "e257fa2e0125bfd5": {
     "title": "Intel's 12 P-Core \"Razor Lake\" Chip Reportedly Gets 120 MB of bLLC",
     "title_norm": "intel s 12 p core  razor lake  chip reportedly gets 120 mb of bllc",
@@ -159,5 +152,19 @@
     "link": "https://elchapuzasinformatico.com/2026/12/nvidia-rtx-5070-gpu-gb203-temperaturas-overclocking-shaders-desbloqueables/",
     "source": "El Chapuzas Informático",
     "seen_at": "2026-12-29T15:52:30.758054+00:00"
+  },
+  "23c9338c2dabf4db": {
+    "title": "NVIDIA SLI Reportedly Unlocked on GeForce RTX 50 Series GPUs, Dual RTX 5090s Secure Third Place in 3DMark Hall of Fame",
+    "title_norm": "nvidia sli reportedly unlocked on geforce rtx 50 series gpus  dual rtx 5090s secure third place in 3dmark hall of fame",
+    "link": "https://wccftech.com/nvidia-sli-reportedly-unlocked-on-geforce-rtx-50-series-gpus-dual-rtx-5090s-secure-third-place-in-3dmark-hall-of-fame/",
+    "source": "Wccftech",
+    "seen_at": "2026-12-30T15:11:54.457370+00:00"
+  },
+  "f1616589e02433c0": {
+    "title": "Intel Flagship Nova Lake Core Ultra 9 4990X BFC Dismantles Ryzen 9 9950X3D2 And Threadripper 9960X In CPU-Z, While Also Breaking The 1,000 Points Single-Core Barrier",
+    "title_norm": "intel flagship nova lake core ultra 9 4990x bfc dismantles ryzen 9 9950x3d2 and threadripper 9960x in cpu z  while also breaking the 1 000 points single core barrier",
+    "link": "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/",
+    "source": "Wccftech",
+    "seen_at": "2026-12-30T15:16:50.939028+00:00"
   }
 }
