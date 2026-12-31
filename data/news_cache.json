@@ -1,11 +1,4 @@
 {
-  "e257fa2e0125bfd5": {
-    "title": "Intel's 12 P-Core \"Razor Lake\" Chip Reportedly Gets 120 MB of bLLC",
-    "title_norm": "intel s 12 p core  razor lake  chip reportedly gets 120 mb of bllc",
-    "link": "https://www.techpowerup.com/355290/intels-12-p-core-razor-lake-chip-reportedly-gets-120-mb-of-bllc",
-    "source": "TechPowerUp",
-    "seen_at": "2026-11-30T20:24:05.439575+00:00"
-  },
   "7712559616478e61": {
     "title": "NVIDIA GeForce RTX 20 & 30 GPUs Get A New Lease On Life With INT8 DLSS Mod, Delivering Up To 15% More FPS & Smoother Ray Tracing",
     "title_norm": "nvidia geforce rtx 20   30 gpus get a new lease on life with int8 dlss mod  delivering up to 15  more fps   smoother ray tracing",
@@ -166,5 +159,12 @@
     "link": "https://wccftech.com/intel-flagship-nova-lake-core-ultra-9-4990x-bfc-dismantles-ryzen-9-9950x3d2/",
     "source": "Wccftech",
     "seen_at": "2026-12-30T15:16:50.939028+00:00"
+  },
+  "e332c352246c5188": {
+    "title": "NVIDIA GeForce GTX 1650 Goes RTX: Hidden 2,304 CUDA Cores, RT & Tensor Cores Unlocked, Cyberpunk 2077 Runs Up To 3.54X Faster",
+    "title_norm": "nvidia geforce gtx 1650 goes rtx  hidden 2 304 cuda cores  rt   tensor cores unlocked  cyberpunk 2077 runs up to 3 54x faster",
+    "link": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/",
+    "source": "Wccftech",
+    "seen_at": "2026-12-31T15:31:28.574788+00:00"
   }
 }
